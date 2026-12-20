@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: #0A0B0D;
+  --color-surface: #111317;
+  --color-surface-elevated: #16191F;
+  --color-surface-hover: #1C2028;
+  --color-border-subtle: #22262E;
+  --color-border-strong: #2E3440;
+
+  --color-ink-primary: #F1F3F5;
+  --color-ink-secondary: #9BA3B0;
+  --color-ink-muted: #6C7483;
+
+  --color-accent: #3B82F6;
+  --color-accent-hover: #2563EB;
+
+  --color-nominal: #22C55E;
+  --color-warning: #EAB308;
+  --color-high: #F97316;
+  --color-critical: #EF4444;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #0A0B0D;
+    color: #F1F3F5;
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+
+  * {
+    border-color: #22262E;
+  }
+
+  input,
+  select,
+  textarea {
+    color-scheme: dark;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for dark console */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0B0D;
+}
+::-webkit-scrollbar-thumb {
+  background: #252A34;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #343B49;
+}
+
+/* React Flow dark theme overrides */
+.react-flow__attribution {
+  display: none;
+}
+.react-flow__controls {
+  background: #111317 !important;
+  border: 1px solid #22262E !important;
+  border-radius: 6px !important;
+  overflow: hidden;
+  box-shadow: none !important;
+}
+.react-flow__controls-button {
+  background: #111317 !important;
+  border-bottom: 1px solid #22262E !important;
+  color: #9BA3B0 !important;
+  fill: #9BA3B0 !important;
+}
+.react-flow__controls-button:hover {
+  background: #1C2028 !important;
+  color: #F1F3F5 !important;
+  fill: #F1F3F5 !important;
+}
+.react-flow__minimap {
+  background: #111317 !important;
+  border: 1px solid #22262E !important;
+  border-radius: 6px !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "SIGNALMIND",
+  "description": "Detect the unusual. Understand the impact. Prevent the incident. Production observability and statistical anomaly intelligence platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
